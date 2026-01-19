@@ -1,0 +1,9 @@
+1. 실행파일 폴더 위치에서 다음을 실행
+python ytdlp_clip_to_tsv.py --url "https://www.youtube.com/watch?v=OjuqLHA3Dls"  --timerange "[00:00]-[00:12]" "[07:23]-[07:38]" "[12:11]-[12:27]"  --outdir "C:\Users\donsh\Desktop\OneDrive\Desktop\[영어]\임시"
+
+2. (1) C:\Users\donsh\Desktop\OneDrive\Desktop\[영어]\임시\ 폴더에서 final.tsv 파일의 첫 열에 한글 번역을 삽입
+(2) C:\Users\donsh\AppData\Roaming\Anki2\사용자 1\collection.media\ 폴더에 "825828_ojuqlha3dls_clip_000731-000747_sentences" 폴더 내의 mp3 클립을 복사
+
+3. anki 앱에서 덱 선택 후 가져오기 실행
+
+4. 스마트폰에서 동기화
